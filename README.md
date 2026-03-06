@@ -53,7 +53,7 @@ docker run -p 8080:8080 youtube-seo-tool
 1. Clone the Repository
 Bash
 
-git clone https://github.com/pra9536/SAAS-Product.git 
+git clone https://github.com/Deepak4448/SEOStudio-.git
 
 2. Backend Setup
 Navigate to the backend directory.
